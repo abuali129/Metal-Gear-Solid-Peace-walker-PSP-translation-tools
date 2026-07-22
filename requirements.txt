@@ -1,0 +1,16 @@
+# PW Mod Studio — Python dependencies (Python 3.11+ on Windows)
+#   pip install -r requirements.txt
+
+# ── Required ──
+PySide6            # GUI: Hub, studios, panels (+ QtMultimedia for briefing clip playback)
+Pillow             # TXP texture PNG encode/decode (texture tool)
+fontTools          # TTF cmap editing (font tool / font_punct_fix)
+freetype-py        # glyph rendering for the bundled ttf2pgf2 (PSP PGF font build)
+arabic-reshaper    # Arabic letter shaping (arabic_forms, studios)
+python-bidi        # bidirectional reordering (arabic_forms)
+
+# ── Recommended ──
+numpy              # ~13x faster TXP DXT encode (a pure-Python fallback exists without it)
+
+# ── Optional ──
+deep-translator    # in-editor Google Translate in the studios (skippable; translate manually)
