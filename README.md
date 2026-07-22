@@ -43,6 +43,7 @@ the `PSP_GAME` folder on disk (`PSP_GAME\USRDIR`, `PSP_GAME\SYSDIR`, …). Point
 `PSP_GAME` folder. Keep the **original ISO** — you'll import the built files back into a copy of it
 at the end (step 7).
 
+Launch the app from **run.bat**
 ### 1. Extract — `psp_extract.py`  (Hub ▸ Extract game files)
 Brings game files into the project's `extracted/`. SLOT and STAGEDAT are unpacked (STAGEDAT also
 unpacks its translatable `.dar`; `.qar` **textures stay packed** — opt‑in), BRIEFING is copied.
